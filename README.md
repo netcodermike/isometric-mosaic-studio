@@ -17,7 +17,7 @@ The first command installs the locked dependencies. The second opens the desktop
 
 ## Use the app
 
-Pick a palette and one of its five paint colors. Click or drag across facets to recolor them. Invert remaps each color to the opposite palette index. Clear resets all facets to the first color. Export the 1000 × 640 composition as PNG.
+Pick a palette and one of its five paint colors. Click or drag across facets to recolor them. Undo edit rolls back the last stroke, inversion, or clear. Invert remaps each color to the opposite palette index. Clear resets all facets to the first color. Export the 1000 × 640 composition as PNG.
 
 Edits are held in memory until the app closes.
 
